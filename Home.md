@@ -8,5 +8,5 @@ Hier gibt es eine Sammlung von C++ Programmen
 2. cmd.cpp
    Diesem Programm kann man beim Aufruf Parameter übergeben, die dann jeweils einer pro Zeile geschrieben werden
 
-2. tankstellen.cpp
+2. tanken.cpp
    Es wird berechnet, ob es sich lohnt zu einer entfernten Tankstelle zu fahren, wenn es dort den Kraftstoff billiger gibt
